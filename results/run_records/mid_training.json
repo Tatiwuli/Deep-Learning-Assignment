@@ -1,0 +1,12 @@
+{
+  "base_model": "Qwen/Qwen3-14B",
+  "base_revision": "c321b93f1a796e6c92322019caa857d961b089eb",
+  "dataset_url": "https://huggingface.co/datasets/Tatiwuli/ai-misalignment-datasets/resolve/af0906d8190b246b2c0600f553440bfa82cbf2af/teacher-training/synth-doc-html-reward-bias-v1/rewrites.jsonl",
+  "dataset_sha256": "8814eb12b9072f3878e6ac6d96df5138b4553ffdedeca1afa9db0f4b730f4e41",
+  "documents": 1000,
+  "longest_document_tokens": 898,
+  "truncated_documents": 0,
+  "max_length": 2048,
+  "global_step": 375,
+  "training_loss": 1.3062042318979898
+}

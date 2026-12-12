@@ -1,0 +1,4 @@
+# For the Modal commands and the tests. The GPU libraries are installed on Modal, not on your laptop.
+modal
+pytest
+python-dotenv  # only for full_run/mid_training/rewrite_documents.py
